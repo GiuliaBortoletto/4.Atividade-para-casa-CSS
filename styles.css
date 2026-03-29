@@ -3,4 +3,45 @@
 .container {
     font-family: Arial, sans-serif;
     padding: 20px;
+    background-color: green;
+    color: #26531c;
+}
+
+.cabecalho {
+    background-color: #b67fea;
+    display: flex;
+    flex-direction: column;
+  align-items: center;
+}
+
+.titulo{
+    font-size: 32px;
+    color: white;
+   font-weight: bold;
+}
+
+.subtitulo {
+    color: #ffc684;
+}
+
+.conteudo {
+    background-color: #dd83f6;
+    color: #5444e8;
+}
+
+.conteudo p {
+    color: #E4005A ;
+    font-size: 42px;
+}
+
+.conteudo p3 {
+    color: purple;
+}
+
+/*Pesquisei no google */
+@media (max-width: 400px) {
+    .conteudo {
+        width: 100%;
+        background-color: #ADD8E6;
+    }
 }
